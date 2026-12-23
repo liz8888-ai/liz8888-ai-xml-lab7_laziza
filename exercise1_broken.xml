@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<class name=CSIT248>
+  <student roll="r1"><Name>Asha</name><city>Tashkent</city><marks>82</marks><email>asha@amity.uz</email></student>
+  <student roll="r2"><name>Ravi</name><city>Samarkand</city><marks>35</student>
+  <student roll="r3"><name>Dilnoza<city></name>Tashkent</city><marks>100</marks></student>
+  <student roll="r4"><name>Timur</name><city>Bukhara</city><marks>48</marks></student>
+</class>
+<class name="CSIT249"/>

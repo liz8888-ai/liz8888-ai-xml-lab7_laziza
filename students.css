@@ -1,0 +1,5 @@
+class, student { display: block; }
+student { margin: 4px 0; }
+name { font-weight: bold; margin-right: 8px; }
+city, email { margin-right: 8px; }
+marks { color: crimson; margin-right: 8px; }

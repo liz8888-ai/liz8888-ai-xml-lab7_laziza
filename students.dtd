@@ -1,0 +1,8 @@
+<!ELEMENT class   (student+)>
+<!ELEMENT student (name, city, marks, email?)>
+<!ELEMENT name    (#PCDATA)>
+<!ELEMENT city    (#PCDATA)>
+<!ELEMENT marks   (#PCDATA)>
+<!ELEMENT email   (#PCDATA)>
+<!ATTLIST class   name CDATA #REQUIRED>
+<!ATTLIST student roll ID    #REQUIRED>
